@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camplung Asri Lovina Dolphin Tour — Booking Online</title>
+  <meta name="description" content="Pesan paket Dolphin Watching, Snorkeling Coral Reef, Swim with Dolphin, Sunset Plankton & Fishing di Pantai Lovina, Bali Utara bersama Camplung Asri Lovina Dolphin Tour." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-camplung.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" id="brand-home-btn">
+        <img src="assets/logo-camplung.svg" alt="Camplung Asri Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">Camplung Asri Lovina</span>
+          <span class="brand-subtitle">Dolphin Tour • North Bali</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <a href="#packages-section" class="nav-link" data-i18n="navPackages">Paket Tur</a>
+        <a href="#booking-section" class="nav-link" data-i18n="navBooking">Pemesanan</a>
+        <a href="#tips-section" class="nav-link" data-i18n="navTips">Tips Tur</a>
+        <a href="#location-section" class="nav-link" data-i18n="navLocation">Lokasi & FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="pill-toggle" aria-label="Pilih Bahasa">
+          <button type="button" data-lang="id" class="active">ID</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <div class="pill-toggle" aria-label="Pilih Mata Uang">
+          <button type="button" data-curr="IDR" class="active">IDR</button>
+          <button type="button" data-curr="USD">USD</button>
+        </div>
+        <button type="button" class="admin-nav-btn" id="toggle-admin-btn" aria-label="Data Pemesanan">
+          <span>📋</span>
+          <span class="admin-nav-label" data-i18n="navAdmin">Data Pemesanan</span>
+          <span class="badge-count" id="nav-booking-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW 1: CUSTOMER BOOKING LANDING -->
+  <main id="view-booking" class="view-section active">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <img src="assets/hero-lovina-sunrise.svg" alt="Sunrise Dolphin Tour Lovina Beach" class="hero-bg" />
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-eyebrow" data-i18n="heroEyebrow">
+          🐬 Lovina, North Bali • 5+ Tahun Pengalaman
+        </div>
+        <h1 data-i18n-html="heroTitle">
+          Nikmati Pagi Ajaib Bersama <span>Lumba-Lumba Lovina</span>
+        </h1>
+        <p data-i18n="heroSubtitle">
+          Tur perahu jukung tradisional untuk menyaksikan sunrise dolphin watching, berenang bersama lumba-lumba, snorkeling terumbu karang, sunset plankton, hingga memancing di perairan tenang Bali Utara.
+        </p>
+        <div class="hero-cta">
+          <a href="#booking-section" class="btn btn-sun btn-lg" data-i18n="heroCtaBook">
+            Pesan Sekarang
+          </a>
+          <a href="#packages-section" class="btn btn-outline-light btn-lg" data-i18n="heroCtaPackages">
+            Lihat Paket & Harga
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <div class="container trust-strip">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">⛵</div>
+          <div>
+            <strong data-i18n="trust1Title">Jukung Tradisional</strong>
+            <span data-i18n="trust1Sub">Kapten lokal & pelampung lengkap</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">🌅</div>
+          <div>
+            <strong data-i18n="trust2Title">Wisata Bertanggung Jawab</strong>
+            <span data-i18n="trust2Sub">5+ tahun pengalaman di Lovina</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">⚡</div>
+          <div>
+            <strong data-i18n="trust3Title">Konfirmasi Cepat</strong>
+            <span data-i18n="trust3Sub">Bukti booking, WA & Google Calendar</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">☕</div>
+          <div>
+            <strong data-i18n="trust4Title">Sarapan Tepi Pantai</strong>
+            <span data-i18n="trust4Sub">Tersedia paket Warung C'A Lovina</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Packages -->
+    <section class="section" id="packages-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="pkgKicker">Our Packages</span>
+          <h2 data-i18n="pkgTitle">Pilih Paket Wisata Bahari Lovina</h2>
+          <p data-i18n="pkgSubtitle">
+            Semua paket tersedia dalam pilihan Private Boat maupun Sharing Boat. Harga khusus grup & promo musiman dapat dikonfirmasi lewat WhatsApp setelah pemesanan.
+          </p>
+        </div>
+        <div class="packages-grid" id="packages-grid"></div>
+      </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section section-alt" id="booking-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="bookKicker">Online Reservation</span>
+          <h2 data-i18n="bookTitle">Formulir Pemesanan Lengkap</h2>
+          <p data-i18n="bookSubtitle">
+            Isi detail perjalanan di bawah ini. Data pemesanan akan otomatis mendapatkan kode booking unik dan siap tersinkronisasi ke Google Sheets, Calendar & Gmail.
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <form class="card" id="booking-form" novalidate>
+            <!-- Step 1: Paket & Jadwal -->
+            <div class="form-step">
+              <h3 class="step-title">
+                <span class="step-num">1</span>
+                <span data-i18n="step1Title">Pilih Paket, Tipe Perahu & Jadwal</span>
+              </h3>
+              <div class="form-grid">
+                <div class="field col-span-2">
+                  <label for="f-package"><span data-i18n="lblPackage">Paket Tur</span> <span class="req">*</span></label>
+                  <select id="f-package" name="packageId" required></select>
+                </div>
+
+                <div class="field col-span-2">
+                  <label data-i18n="lblBoatType">Tipe Perahu</label>
+                  <div class="radio-cards" id="boat-type-group">
+                    <label class="radio-card selected">
+                      <input type="radio" name="boatType" value="Private" checked />
+                      <strong data-i18n="boatPrivateTitle">⛵ Private Boat</strong>
+                      <span data-i18n="boatPrivateDesc">Perahu khusus rombongan sendiri (fleksibel & nyaman)</span>
+                    </label>
+                    <label class="radio-card">
+                      <input type="radio" name="boatType" value="Sharing" />
+                      <strong data-i18n="boatSharingTitle">👥 Sharing Boat</strong>
+                      <span data-i18n="boatSharingDesc">Gabung tamu lain (lebih hemat per orang)</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="f-date"><span data-i18n="lblDate">Tanggal Tur</span> <span class="req">*</span></label>
+                  <input type="date" id="f-date" name="tourDate" required />
+                </div>
+
+                <div class="field">
+                  <label for="f-time"><span data-i18n="lblTime">Jam Keberangkatan</span> <span class="req">*</span></label>
+                  <select id="f-time" name="timeSlot" required></select>
+                  <span class="field-hint" data-i18n="hintArrive">Harap hadir 15 menit sebelum keberangkatan</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Jumlah Peserta -->
+            <div class="form-step">
+              <h3 class="step-title">
+                <span class="step-num">2</span>
+                <span data-i18n="step2Title">Jumlah Peserta</span>
+              </h3>
+              <div class="form-grid-3">
+                <div class="pax-box">
+                  <div class="pax-label">
+                    <strong data-i18n="lblAdults">Dewasa</strong>
+                    <span data-i18n="lblAdultsSub">11+ tahun</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" data-pax-btn="adults" data-delta="-1">−</button>
+                    <input type="number" id="f-adults" name="adults" value="2" min="1" max="30" readonly />
+                    <button type="button" data-pax-btn="adults" data-delta="1">+</button>
+                  </div>
+                </div>
+                <div class="pax-box">
+                  <div class="pax-label">
+                    <strong data-i18n="lblChildren">Anak-anak</strong>
+                    <span data-i18n="lblChildrenSub">3–10 tahun</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" data-pax-btn="children" data-delta="-1">−</button>
+                    <input type="number" id="f-children" name="children" value="0" min="0" max="20" readonly />
+                    <button type="button" data-pax-btn="children" data-delta="1">+</button>
+                  </div>
+                </div>
+                <div class="pax-box">
+                  <div class="pax-label">
+                    <strong data-i18n="lblInfants">Bayi</strong>
+                    <span data-i18n="lblInfantsSub">&lt; 3 thn (Gratis)</span>
+                  </div>
+                  <div class="stepper">
+                    <button type="button" data-pax-btn="infants" data-delta="-1">−</button>
+                    <input type="number" id="f-infants" name="infants" value="0" min="0" max="10" readonly />
+                    <button type="button" data-pax-btn="infants" data-delta="1">+</button>
+                  </div>
+                </div>
+              </div>
+              <p class="field-hint" id="boat-capacity-hint" style="margin:0.65rem 0 0;"></p>
+            </div>
+
+            <!-- Step 3: Data Pemesan & Penjemputan -->
+            <div class="form-step">
+              <h3 class="step-title">
+                <span class="step-num">3</span>
+                <span data-i18n="step3Title">Data Pemesan & Penjemputan</span>
+              </h3>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="f-name"><span data-i18n="lblName">Nama Lengkap</span> <span class="req">*</span></label>
+                  <input type="text" id="f-name" name="customerName" required data-i18n-placeholder="phName" placeholder="Contoh: Made Wijaya / Sarah Miller" />
+                </div>
+                <div class="field">
+                  <label for="f-wa"><span data-i18n="lblWhatsapp">Nomor WhatsApp</span> <span class="req">*</span></label>
+                  <input type="tel" id="f-wa" name="whatsapp" required data-i18n-placeholder="phWhatsapp" placeholder="Contoh: 081234567890 / +61412345678" />
+                </div>
+                <div class="field">
+                  <label for="f-email"><span data-i18n="lblEmail">Email (untuk bukti booking)</span> <span class="req">*</span></label>
+                  <input type="email" id="f-email" name="email" required data-i18n-placeholder="phEmail" placeholder="nama@email.com" />
+                </div>
+                <div class="field">
+                  <label for="f-country" data-i18n="lblCountry">Kota / Negara Asal</label>
+                  <input type="text" id="f-country" name="country" placeholder="Indonesia / Australia / Germany" />
+                </div>
+                <div class="field">
+                  <label for="f-tour-lang" data-i18n="lblTourLang">Bahasa Panduan</label>
+                  <select id="f-tour-lang" name="language">
+                    <option value="id">Bahasa Indonesia</option>
+                    <option value="en">English</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-pickup" data-i18n="lblPickup">Metode Kedatangan</label>
+                  <select id="f-pickup" name="pickupType">
+                    <option value="Meeting Point" data-i18n="optMeetingPoint">Datang Langsung (Pantai Celuk Agung)</option>
+                    <option value="Hotel Pickup" data-i18n="optHotelPickup">Penjemputan Hotel / Villa</option>
+                  </select>
+                </div>
+                <div class="field col-span-2" id="hotel-field-wrap" style="display:none;">
+                  <label for="f-hotel"><span data-i18n="lblHotel">Nama Hotel / Villa & Alamat / Link Google Maps</span> <span class="req">*</span></label>
+                  <input type="text" id="f-hotel" name="hotelName" data-i18n-placeholder="phHotel" placeholder="Contoh: Sunari Beach Resort Lovina, Kamar 204" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4: Layanan Tambahan -->
+            <div class="form-step">
+              <h3 class="step-title">
+                <span class="step-num">4</span>
+                <span data-i18n="step4Title">Layanan Tambahan (Opsional)</span>
+              </h3>
+              <div class="addons-grid" id="addons-grid"></div>
+            </div>
+
+            <!-- Step 5: Preferensi & Pembayaran -->
+            <div class="form-step">
+              <h3 class="step-title">
+                <span class="step-num">5</span>
+                <span data-i18n="step5Title">Catatan Khusus & Metode Pembayaran</span>
+              </h3>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="f-swim" data-i18n="lblSwim">Kemampuan Berenang</label>
+                  <select id="f-swim" name="swimmingLevel">
+                    <option value="Bisa Berenang" data-i18n="swimGood">Bisa Berenang</option>
+                    <option value="Pemula" data-i18n="swimBeginner">Pemula (Butuh Pelampung)</option>
+                    <option value="Tidak Bisa" data-i18n="swimNone">Tidak Bisa Berenang</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-payment" data-i18n="lblPayment">Pilihan Pembayaran</label>
+                  <select id="f-payment" name="paymentMethod"></select>
+                </div>
+                <div class="field col-span-2">
+                  <label for="f-source" data-i18n="lblSource">Tahu Camplung Asri dari mana?</label>
+                  <select id="f-source" name="source"></select>
+                </div>
+                <div class="field col-span-2">
+                  <label for="f-notes" data-i18n="lblNotes">Catatan / Alergi Makanan / Kebutuhan Medis</label>
+                  <textarea id="f-notes" name="dietaryOrNotes" data-i18n-placeholder="phNotes" placeholder="Contoh: vegetarian untuk sarapan, butuh pelampung ukuran anak, bawa obat mabuk laut pribadi, permintaan surprise ulang tahun..."></textarea>
+                </div>
+              </div>
+            </div>
+
+            <label class="consent-box">
+              <input type="checkbox" id="f-consent" required />
+              <span data-i18n="consentText">
+                Saya memahami jadwal keberangkatan bergantung pada kondisi cuaca & keselamatan laut, serta bersedia dikonfirmasi oleh tim Camplung Asri Lovina Dolphin Tour melalui WhatsApp/Email.
+              </span>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-booking-btn">
+              <span data-i18n="btnSubmit">🐬 Konfirmasi & Buat Pemesanan</span>
+            </button>
+          </form>
+
+          <!-- Sticky Summary -->
+          <aside class="summary-card" aria-label="Ringkasan Pemesanan">
+            <h3>
+              <span data-i18n="sumTitle">Ringkasan Booking</span>
+              <span class="chip chip-popular" id="sum-boat-chip">Private</span>
+            </h3>
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span data-i18n="sumPackage">Paket</span>
+                <strong id="sum-package">-</strong>
+              </div>
+              <div class="summary-row">
+                <span data-i18n="sumSchedule">Jadwal</span>
+                <strong id="sum-schedule">-</strong>
+              </div>
+              <div class="summary-row">
+                <span data-i18n="sumDuration">Durasi</span>
+                <strong id="sum-duration">-</strong>
+              </div>
+              <div class="summary-row">
+                <span data-i18n="sumPax">Peserta</span>
+                <strong id="sum-pax">2 Dewasa</strong>
+              </div>
+              <div class="summary-row">
+                <span data-i18n="sumBoats">Perahu</span>
+                <strong id="sum-boats">1 Jukung</strong>
+              </div>
+              <div class="summary-row">
+                <span data-i18n="sumAddons">Add-ons</span>
+                <strong id="sum-addons">-</strong>
+              </div>
+              <div class="summary-row">
+                <span data-i18n="sumBaseCost">Biaya Paket</span>
+                <strong id="sum-base-cost">Rp 0</strong>
+              </div>
+              <div class="summary-row">
+                <span data-i18n="sumAddonCost">Biaya Add-ons</span>
+                <strong id="sum-addon-cost">Rp 0</strong>
+              </div>
+            </div>
+            <div class="summary-total">
+              <span data-i18n="sumTotalLabel">Estimasi Total</span>
+              <strong id="sum-total">Rp 0</strong>
+            </div>
+            <p class="summary-note" data-i18n="sumNote">
+              * Estimasi awal — tidak ada biaya tersembunyi. Harga final & penawaran khusus grup dikonfirmasi via WhatsApp.
+            </p>
+            <div class="sync-indicator-box" id="customer-sync-status">
+              <span class="dot dot-amber"></span>
+              <span>Mode Lokal (Siap disambungkan ke Google Sheets)</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Tips Penting (adapted from IG @camplungasrilovina_dolphintour) -->
+    <section class="section" id="tips-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="tipsKicker">4 Tips Sebelum Berangkat</span>
+          <h2 data-i18n="tipsTitle">Panduan Wisata Lumba-Lumba Bertanggung Jawab</h2>
+          <p data-i18n="tipsSubtitle">
+            Dikutip dari edukasi resmi @camplungasrilovina_dolphintour agar pengalaman liburan Anda aman, nyaman, dan ramah satwa liar.
+          </p>
+        </div>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <span class="tip-num">1</span>
+            <h4 data-i18n="tip1Title">Pilih Operator Tepercaya</h4>
+            <p data-i18n="tip1Desc">Pastikan bersama kapten lokal berpengalaman yang mengutamakan keselamatan & etika menonton lumba-lumba tanpa mengejar satwa.</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">2</span>
+            <h4 data-i18n="tip2Title">Berangkat Pagi Hari</h4>
+            <p data-i18n="tip2Desc">Pilih slot sunrise (05:30–06:00 WITA) saat laut Lovina paling tenang dan lumba-lumba paling aktif di habitat alaminya.</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">3</span>
+            <h4 data-i18n="tip3Title">Bawa Kamera Zoom</h4>
+            <p data-i18n="tip3Desc">Gunakan kamera atau ponsel dengan fitur zoom agar dapat mengabadikan momen terbaik tanpa mengganggu kenyamanan lumba-lumba.</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">4</span>
+            <h4 data-i18n="tip4Title">Siapkan Obat Pribadi</h4>
+            <p data-i18n="tip4Desc">Bawa obat-obatan pribadi seperti paracetamol, obat maag, atau obat mabuk laut untuk mengantisipasi kebutuhan selama di laut.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & FAQ -->
+    <section class="section section-alt" id="location-section">
+      <div class="container info-grid">
+        <div class="card">
+          <span class="section-kicker" data-i18n="locKicker">Meeting Point & Kontak</span>
+          <h3 style="margin:0.2rem 0 0.6rem;font-family:'Playfair Display',Georgia,serif;font-size:1.55rem;color:var(--navy-900);" data-i18n="locTitle">Pantai Celuk Agung, Lovina</h3>
+          <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">
+            Jl. Pantai Celuk Agung, Banjar Munduk, Desa Anturan, Kec. Buleleng, Kabupaten Buleleng, Bali 81119
+          </p>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span>📱</span>
+              <div>
+                <strong data-i18n="lblWaPhone">WhatsApp / Telepon</strong>
+                <a id="contact-wa-link" href="#" target="_blank" rel="noopener">+62 813-3855-8248</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span>📸</span>
+              <div>
+                <strong>Instagram</strong>
+                <a href="https://www.instagram.com/camplungasrilovina_dolphintour/" target="_blank" rel="noopener">@camplungasrilovina_dolphintour</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span>🎵</span>
+              <div>
+                <strong>TikTok</strong>
+                <a href="https://www.tiktok.com/@camplung.asri.lov" target="_blank" rel="noopener">@camplung.asri.lov</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span>✉️</span>
+              <div>
+                <strong>Email</strong>
+                <a id="contact-email-link" href="mailto:info@camplungasrilovinadolphintour.web.id">info@camplungasrilovinadolphintour.web.id</a>
+              </div>
+            </div>
+          </div>
+          <iframe
+            class="map-frame"
+            title="Peta Meeting Point Pantai Celuk Agung Lovina"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=115.018%2C-8.174%2C115.048%2C-8.152&layer=mapnik&marker=-8.1636%2C115.0333">
+          </iframe>
+          <div style="margin-top:0.85rem;display:flex;gap:0.6rem;flex-wrap:wrap;">
+            <a id="open-gmaps-btn" class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=Pantai+Celuk+Agung+Anturan+Lovina+Bali" target="_blank" rel="noopener" data-i18n="btnOpenMaps">📍 Buka di Google Maps</a>
+            <a class="btn btn-outline btn-sm" href="https://linktr.ee/camplungasrilovina" target="_blank" rel="noopener" data-i18n="btnLinktree">🔗 Linktree Resmi</a>
+          </div>
+        </div>
+
+        <div>
+          <span class="section-kicker">FAQ</span>
+          <h3 style="margin:0.2rem 0 1rem;font-family:'Playfair Display',Georgia,serif;font-size:1.55rem;color:var(--navy-900);" data-i18n="faqTitle">Pertanyaan yang Sering Diajukan</h3>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary data-i18n="faq1Q">Apakah pasti bisa melihat lumba-lumba di Lovina?</summary>
+              <p data-i18n="faq1A">Lumba-lumba di Lovina hidup bebas di alam liar sehingga tingkat kemunculannya sangat tinggi saat pagi hari (sekitar 85–95% di hari cuaca baik), namun tetap bergantung pada alam & ombak.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq2Q">Bagaimana jika cuaca buruk atau hujan deras?</summary>
+              <p data-i18n="faq2A">Keselamatan tamu adalah prioritas utama. Jika kapten menilai kondisi laut tidak aman, jadwal dapat di-reschedule ke hari berikutnya atau dibatalkan sesuai kesepakatan.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq3Q">Apakah alat snorkeling & jaket pelampung sudah termasuk?</summary>
+              <p data-i18n="faq3A">Ya! Semua paket menyediakan jaket pelampung (dewasa & anak). Paket snorkeling & swim sudah termasuk masker, snorkel, dan fins.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq4Q">Apakah anak-anak atau yang tidak bisa berenang boleh ikut?</summary>
+              <p data-i18n="faq4A">Tentu! Tur menonton lumba-lumba & sunset sangat ramah keluarga. Bagi pemula yang ingin berenang/snorkeling, kapten menyediakan pelampung & panduan ekstra.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq5Q">Bagaimana sistem pembayaran & DP?</summary>
+              <p data-i18n="faq5A">Tersedia pembayaran tunai di lokasi (Cash IDR), Transfer Bank, QRIS, maupun Wise/PayPal untuk tamu mancanegara. Detail pembayaran dikonfirmasi setelah Anda menerima kode booking.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW 2: ADMIN / BOOKING DATA & GOOGLE SYNC -->
+  <main id="view-admin" class="view-section">
+    <section class="section" style="padding-top:2rem;">
+      <div class="container">
+        <div class="admin-header-bar">
+          <div>
+            <h2>📋 Data Pemesanan & Sinkronisasi Google Workspace</h2>
+            <p>Kelola seluruh pesanan masuk, ekspor CSV/JSON, dan sinkronkan langsung ke Google Sheets, Calendar, Gmail & Drive via Apps Script.</p>
+          </div>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="back-to-booking-btn">← Kembali ke Halaman Booking</button>
+            <button type="button" class="btn btn-primary btn-sm" id="open-manual-booking-btn">+ Tambah Booking Manual</button>
+          </div>
+        </div>
+
+        <!-- KPIs -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span>Total Booking</span>
+            <strong id="kpi-total">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span>Total Tamu (Pax Aktif)</span>
+            <strong id="kpi-pax">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span>Baru / Menunggu DP</span>
+            <strong id="kpi-pending">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span>Terkonfirmasi</span>
+            <strong id="kpi-confirmed">0</strong>
+          </div>
+          <div class="kpi-card accent">
+            <span>Estimasi Omzet Aktif</span>
+            <strong id="kpi-revenue">Rp 0</strong>
+          </div>
+        </div>
+
+        <!-- Google Workspace Integration Panel -->
+        <div class="google-sync-panel">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.8rem;">
+            <div>
+              <strong style="font-size:1rem;color:var(--navy-900);">🔗 Integrasi Google Apps Script & Google Apps</strong>
+              <div style="font-size:0.82rem;color:var(--text-muted);" id="sync-connection-label">
+                Belum terhubung ke Google Sheets — data tersimpan sementara di browser lokal.
+              </div>
+            </div>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <button type="button" class="btn btn-outline btn-sm" id="pull-sheet-btn">⬇ Tarik dari Sheet</button>
+              <button type="button" class="btn btn-primary btn-sm" id="batch-sync-btn">⬆ Sinkronkan Semua ke Sheet</button>
+            </div>
+          </div>
+
+          <div class="google-apps-strip" id="google-apps-chips">
+            <span class="g-chip" data-gchip="sheet">📊 Google Sheets</span>
+            <span class="g-chip" data-gchip="calendar">📅 Google Calendar</span>
+            <span class="g-chip" data-gchip="gmail">✉️ Gmail Konfirmasi</span>
+            <span class="g-chip" data-gchip="drive">🗂 Google Drive Receipt</span>
+            <span class="g-chip connected">📍 Google Maps</span>
+          </div>
+
+          <div class="sync-form-row">
+            <div class="field">
+              <label for="cfg-script-url">Google Apps Script Web App URL</label>
+              <input type="url" id="cfg-script-url" placeholder="https://script.google.com/macros/s/AKfycb.../exec" />
+            </div>
+            <div class="field">
+              <label for="cfg-script-token">API Token (Opsional)</label>
+              <input type="password" id="cfg-script-token" placeholder="Sama dengan Code.gs" />
+            </div>
+            <button type="button" class="btn btn-primary" id="save-test-sync-btn">Simpan & Uji Koneksi</button>
+          </div>
+          <p class="field-hint" style="margin:0.55rem 0 0;">
+            Panduan lengkap tersedia di file <code>google-apps-script/SETUP_GUIDE.md</code> dan script backend di <code>google-apps-script/Code.gs</code>.
+          </p>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="admin-toolbar">
+          <div class="filter-group">
+            <input type="search" id="admin-search" placeholder="Cari Booking ID, nama, WA, hotel..." />
+            <select id="admin-filter-status">
+              <option value="">Semua Status</option>
+              <option value="Baru">Baru</option>
+              <option value="Menunggu DP">Menunggu DP</option>
+              <option value="Terkonfirmasi">Terkonfirmasi</option>
+              <option value="Selesai">Selesai</option>
+              <option value="Dibatalkan">Dibatalkan</option>
+            </select>
+            <select id="admin-filter-package">
+              <option value="">Semua Paket</option>
+            </select>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="export-csv-btn">📄 Export CSV (Sheet)</button>
+            <button type="button" class="btn btn-outline btn-sm" id="export-json-btn">{ } Export JSON</button>
+            <button type="button" class="btn btn-outline btn-sm" id="seed-demo-btn">✨ Muat Contoh Data</button>
+          </div>
+        </div>
+
+        <!-- Table -->
+        <p class="table-scroll-hint">↔ Geser tabel ke kiri/kanan untuk melihat semua kolom</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Booking ID & Waktu</th>
+                <th>Status & Sync</th>
+                <th>Jadwal Tur</th>
+                <th>Paket & Perahu</th>
+                <th>Peserta</th>
+                <th>Data Pemesan</th>
+                <th>Penjemputan & Add-ons</th>
+                <th>Pembayaran</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="admin-table-body"></tbody>
+          </table>
+          <div id="admin-empty-state" class="empty-state" style="display:none;">
+            <p style="font-size:1.05rem;font-weight:700;color:var(--navy-900);margin:0 0 0.4rem;">Belum ada data pemesanan</p>
+            <p style="margin:0 0 1rem;font-size:0.88rem;">Buat booking baru lewat formulir pelanggan, klik "Tambah Booking Manual", atau muat contoh data untuk uji coba.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div style="display:flex;align-items:center;gap:0.75rem;">
+          <img src="assets/logo-camplung.svg" alt="Camplung Asri" style="width:42px;height:42px;border-radius:50%;" />
+          <div>
+            <strong style="color:#fff;font-size:0.98rem;">Camplung Asri Lovina Dolphin Tour</strong>
+            <div style="font-size:0.78rem;color:#7dd3fc;">Pantai Celuk Agung, Desa Anturan, Lovina, Bali Utara</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/camplungasrilovina_dolphintour/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.tiktok.com/@camplung.asri.lov" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://linktr.ee/camplungasrilovina" target="_blank" rel="noopener">Linktree</a>
+          <a id="footer-wa-link" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <span>© <span id="footer-year">2026</span> Camplung Asri Lovina Dolphin Tour. All rights reserved.</span>
+        <span data-i18n="footerSyncNote">Siap terhubung ke Google Sheets • Calendar • Gmail • Drive</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: BOOKING CONFIRMATION -->
+  <div class="modal-backdrop" id="modal-confirm" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="confirm-title">🎉 Pemesanan Berhasil Dibuat!</h3>
+        <button type="button" class="modal-close" data-close-modal="modal-confirm" aria-label="Tutup">×</button>
+      </div>
+      <div class="modal-body" id="confirm-modal-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline btn-sm" id="confirm-copy-btn">📋 Salin Kode Booking</button>
+        <button type="button" class="btn btn-primary btn-sm" data-close-modal="modal-confirm">Selesai</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: EDIT / DETAIL BOOKING -->
+  <div class="modal-backdrop" id="modal-edit" role="dialog" aria-modal="true">
+    <div class="modal modal-lg">
+      <div class="modal-head">
+        <h3 id="edit-modal-title">Detail & Edit Pemesanan</h3>
+        <button type="button" class="modal-close" data-close-modal="modal-edit" aria-label="Tutup">×</button>
+      </div>
+      <form id="edit-booking-form">
+        <div class="modal-body" id="edit-modal-body"></div>
+        <div class="modal-foot">
+          <button type="button" class="btn btn-danger-soft btn-sm" id="edit-delete-btn" style="margin-right:auto;">🗑 Hapus</button>
+          <a class="btn btn-whatsapp btn-sm" id="edit-wa-btn" href="#" target="_blank" rel="noopener">💬 WhatsApp Tamu</a>
+          <button type="button" class="btn btn-outline btn-sm" data-close-modal="modal-edit">Batal</button>
+          <button type="submit" class="btn btn-primary btn-sm">💾 Simpan & Sync</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: MANUAL BOOKING -->
+  <div class="modal-backdrop" id="modal-manual" role="dialog" aria-modal="true">
+    <div class="modal modal-lg">
+      <div class="modal-head">
+        <h3>+ Tambah Booking Manual (Walk-in / Chat WA / IG)</h3>
+        <button type="button" class="modal-close" data-close-modal="modal-manual" aria-label="Tutup">×</button>
+      </div>
+      <form id="manual-booking-form">
+        <div class="modal-body">
+          <div class="form-grid">
+            <div class="field">
+              <label>Paket Tur *</label>
+              <select name="packageId" id="m-package" required></select>
+            </div>
+            <div class="field">
+              <label>Tipe Perahu</label>
+              <select name="boatType">
+                <option value="Private">Private</option>
+                <option value="Sharing">Sharing</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Tanggal Tur *</label>
+              <input type="date" name="tourDate" id="m-date" required />
+            </div>
+            <div class="field">
+              <label>Jam Keberangkatan</label>
+              <input type="text" name="timeSlot" value="05:30 WITA" required />
+            </div>
+            <div class="field">
+              <label>Nama Pemesan *</label>
+              <input type="text" name="customerName" required placeholder="Nama tamu" />
+            </div>
+            <div class="field">
+              <label>No. WhatsApp *</label>
+              <input type="tel" name="whatsapp" required placeholder="08..." />
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="Opsional" />
+            </div>
+            <div class="field">
+              <label>Negara / Asal</label>
+              <input type="text" name="country" value="Indonesia" />
+            </div>
+            <div class="field">
+              <label>Dewasa</label>
+              <input type="number" name="adults" min="1" value="2" />
+            </div>
+            <div class="field">
+              <label>Anak (3–10 thn)</label>
+              <input type="number" name="children" min="0" value="0" />
+            </div>
+            <div class="field">
+              <label>Status Booking</label>
+              <select name="status">
+                <option value="Baru">Baru</option>
+                <option value="Menunggu DP">Menunggu DP</option>
+                <option value="Terkonfirmasi" selected>Terkonfirmasi</option>
+                <option value="Selesai">Selesai</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Status Pembayaran</label>
+              <select name="paymentStatus">
+                <option value="Belum Bayar">Belum Bayar</option>
+                <option value="DP">DP</option>
+                <option value="Lunas">Lunas</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Metode Bayar</label>
+              <select name="paymentMethod" id="m-payment"></select>
+            </div>
+            <div class="field">
+              <label>Sumber Info</label>
+              <select name="source">
+                <option value="Instagram">Instagram DM</option>
+                <option value="Walk-in">Walk-in</option>
+                <option value="TikTok">TikTok</option>
+                <option value="Hotel">Hotel / Villa</option>
+                <option value="Website">Website</option>
+                <option value="Other">Lainnya</option>
+              </select>
+            </div>
+            <div class="field col-span-2">
+              <label>Hotel / Titik Jemput</label>
+              <input type="text" name="hotelName" placeholder="Kosongkan jika langsung ke Meeting Point" />
+            </div>
+            <div class="field col-span-2">
+              <label>Catatan</label>
+              <textarea name="dietaryOrNotes" placeholder="Catatan tambahan tamu..."></textarea>
+            </div>
+          </div>
+        </div>
+        <div class="modal-foot">
+          <button type="button" class="btn btn-outline btn-sm" data-close-modal="modal-manual">Batal</button>
+          <button type="submit" class="btn btn-primary btn-sm">Simpan & Sinkronkan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: PIN LOCK (optional) -->
+  <div class="modal-backdrop" id="modal-pin" role="dialog" aria-modal="true">
+    <div class="modal" style="width:min(380px,100%);">
+      <div class="modal-head">
+        <h3>🔐 PIN Admin Diperlukan</h3>
+        <button type="button" class="modal-close" data-close-modal="modal-pin" aria-label="Tutup">×</button>
+      </div>
+      <form id="pin-form">
+        <div class="modal-body">
+          <div class="field">
+            <label for="pin-input">Masukkan PIN (diatur di <code>config.js</code>)</label>
+            <input type="password" id="pin-input" autocomplete="off" required placeholder="••••" />
+          </div>
+        </div>
+        <div class="modal-foot">
+          <button type="button" class="btn btn-outline btn-sm" data-close-modal="modal-pin">Batal</button>
+          <button type="submit" class="btn btn-primary btn-sm">Buka Panel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

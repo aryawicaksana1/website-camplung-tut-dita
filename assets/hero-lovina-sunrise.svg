@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sunrise Dolphin Watching at Lovina Beach">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07223B"/>
+      <stop offset="32%" stop-color="#0E4B75"/>
+      <stop offset="62%" stop-color="#1D8AA8"/>
+      <stop offset="82%" stop-color="#F59E6C"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="62%" cy="56%" r="36%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="1"/>
+      <stop offset="22%" stop-color="#FDE047" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#FB923C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0E4B75" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#167B9C"/>
+      <stop offset="30%" stop-color="#0C5675"/>
+      <stop offset="70%" stop-color="#083550"/>
+      <stop offset="100%" stop-color="#041E30"/>
+    </linearGradient>
+    <linearGradient id="sunReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FDBA74" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0C5675" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1200" height="410" fill="url(#sky)"/>
+  <rect width="1200" height="410" fill="url(#sunGlow)"/>
+
+  <!-- Soft Dawn Clouds -->
+  <g fill="#FFF7ED" opacity="0.16">
+    <ellipse cx="260" cy="175" rx="180" ry="22"/>
+    <ellipse cx="340" cy="164" rx="110" ry="18"/>
+    <ellipse cx="940" cy="210" rx="190" ry="20"/>
+    <ellipse cx="860" cy="198" rx="100" ry="14"/>
+  </g>
+
+  <!-- Rising Sun -->
+  <circle cx="744" cy="368" r="68" fill="#FEF3C7" opacity="0.95"/>
+
+  <!-- Distant North Bali Volcanic Hills -->
+  <path d="M0 378 Q120 322 250 350 Q380 280 510 340 Q620 315 710 368 L0 385 Z" fill="#0B334E" opacity="0.78"/>
+  <path d="M740 375 Q870 336 990 354 Q1100 312 1200 348 L1200 385 L740 385 Z" fill="#092B42" opacity="0.82"/>
+
+  <!-- Ocean Surface -->
+  <rect y="368" width="1200" height="307" fill="url(#sea)"/>
+  <!-- Golden Sun Reflection Path -->
+  <path d="M645 368 L845 368 L940 675 L550 675 Z" fill="url(#sunReflect)"/>
+  <g stroke="#FEF08A" stroke-linecap="round" opacity="0.55">
+    <line x1="690" y1="386" x2="798" y2="386" stroke-width="3"/>
+    <line x1="665" y1="406" x2="824" y2="406" stroke-width="3.5"/>
+    <line x1="680" y1="430" x2="812" y2="430" stroke-width="3"/>
+    <line x1="640" y1="462" x2="848" y2="462" stroke-width="4" opacity="0.45"/>
+    <line x1="670" y1="500" x2="820" y2="500" stroke-width="4" opacity="0.35"/>
+    <line x1="615" y1="548" x2="865" y2="548" stroke-width="5" opacity="0.22"/>
+  </g>
+
+  <!-- Gentle Horizontal Ripples -->
+  <g fill="none" stroke="#67E8F9" stroke-linecap="round" opacity="0.2">
+    <path d="M40 420 Q160 412 280 420 T520 420" stroke-width="2"/>
+    <path d="M90 485 Q240 475 390 485 T690 485" stroke-width="2.5"/>
+    <path d="M780 515 Q930 505 1080 515 T1200 515" stroke-width="2.5"/>
+    <path d="M180 590 Q360 578 540 590 T900 590" stroke-width="3"/>
+  </g>
+
+  <!-- Distant Jukung Boat -->
+  <g transform="translate(880, 392) scale(0.55)" opacity="0.78">
+    <path d="M0 24 Q70 36 160 22 L152 10 Q72 20 8 12 Z" fill="#041928"/>
+    <path d="M22 14 L22 -14 L126 -14 L126 14" fill="none" stroke="#041928" stroke-width="3"/>
+    <path d="M16 -14 L134 -14 L128 -26 L22 -26 Z" fill="#07223B"/>
+    <path d="M-20 34 Q75 44 185 34" fill="none" stroke="#041928" stroke-width="4"/>
+    <path d="M48 22 L28 36 M112 22 L134 36" stroke="#041928" stroke-width="2.5"/>
+  </g>
+
+  <!-- Leaping Wild Dolphins Pod -->
+  <g fill="#041827">
+    <!-- Main dolphin leaping gracefully -->
+    <path d="M510 478 C525 426 575 396 632 406 C605 415 588 430 582 444 C595 434 608 431 614 434 C592 445 574 462 558 483 C545 493 532 508 524 526 C512 515 501 510 489 510 C501 500 508 490 510 478 Z"/>
+    <!-- Splash arc -->
+    <path d="M490 486 Q504 474 516 485 M546 490 Q568 474 590 490" fill="none" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+    <!-- Second dolphin -->
+    <path d="M645 462 C655 426 690 406 728 414 C710 420 698 430 694 440 C703 433 712 431 716 433 C701 441 688 452 678 467 C668 474 660 483 655 496 C646 488 638 485 630 485 C639 478 644 470 645 462 Z" opacity="0.92"/>
+  </g>
+
+  <!-- Foreground Traditional Balinese Jukung Boat (Silhouette + Crisp White Hull) -->
+  <g transform="translate(115, 455)">
+    <!-- Water wake -->
+    <ellipse cx="165" cy="94" rx="190" ry="11" fill="#67E8F9" opacity="0.18"/>
+    <!-- Outrigger Float (Katir) -->
+    <path d="M-28 96 Q175 110 355 92" fill="none" stroke="#0B3B5E" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-28 95 Q175 109 355 91" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0.6"/>
+    <!-- Crossbeams -->
+    <path d="M92 66 L52 96 M248 64 L288 94" stroke="#082A45" stroke-width="5" stroke-linecap="round"/>
+    <!-- Main Hull -->
+    <path d="M0 58 C18 76 92 84 195 80 C282 76 340 58 362 34 L346 30 C318 46 254 56 184 57 C112 58 46 50 18 36 Z" fill="#F8FAFC"/>
+    <path d="M12 50 C88 68 250 70 350 40" fill="none" stroke="#0284C7" stroke-width="6"/>
+    <path d="M22 60 C100 76 244 77 338 50" fill="none" stroke="#0B2D48" stroke-width="4"/>
+    <!-- Canopy Frame & Sunshade -->
+    <path d="M96 54 L96 -14 M222 52 L222 -14" stroke="#0B2D48" stroke-width="5"/>
+    <path d="M72 -12 Q160 -28 248 -12 L238 2 Q160 -12 82 2 Z" fill="#0E7490"/>
+    <path d="M72 -12 Q160 -28 248 -12" fill="none" stroke="#67E8F9" stroke-width="2.5"/>
+    <!-- Subtle Captain & Guest Silhouettes -->
+    <circle cx="290" cy="30" r="8" fill="#0B2D48"/>
+    <path d="M280 56 Q290 36 302 54" fill="#0B2D48"/>
+    <circle cx="145" cy="34" r="7.5" fill="#0B2D48"/>
+    <path d="M135 55 Q145 38 156 54" fill="#0B2D48"/>
+    <circle cx="176" cy="35" r="7.5" fill="#0B2D48"/>
+    <path d="M166 55 Q176 39 187 54" fill="#0B2D48"/>
+  </g>
+</svg>

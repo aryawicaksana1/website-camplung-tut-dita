@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Coral Reef Snorkeling in North Bali">
+  <defs>
+    <linearGradient id="underwater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="35%" stop-color="#0891B2"/>
+      <stop offset="75%" stop-color="#0B4F71"/>
+      <stop offset="100%" stop-color="#05273E"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECFEFF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#underwater)"/>
+  <!-- Surface shimmer -->
+  <path d="M0 44 Q100 24 200 44 T400 44 T600 44 T800 44 L800 0 L0 0 Z" fill="#CFFAFE" opacity="0.45"/>
+  <!-- Sun rays -->
+  <g fill="url(#ray)">
+    <polygon points="120,0 240,0 160,520 30,520"/>
+    <polygon points="330,0 480,0 420,560 240,560"/>
+    <polygon points="560,0 690,0 660,480 490,480"/>
+  </g>
+  <!-- Distant Seabed & Reef Shapes -->
+  <path d="M0 495 Q160 440 310 478 Q490 420 650 468 Q730 440 800 462 L800 600 L0 600 Z" fill="#07344E"/>
+  <!-- Colorful Coral Reefs -->
+  <path d="M40 600 Q60 470 110 462 Q130 410 155 445 Q175 400 205 450 Q230 430 248 480 Q275 510 280 600 Z" fill="#0D9488"/>
+  <path d="M105 565 C96 525 112 492 108 455 C124 474 128 505 138 515 C144 470 168 442 174 415 C182 456 172 505 166 565 Z" fill="#F97316" opacity="0.9"/>
+  <path d="M560 600 Q595 455 645 450 Q670 390 695 435 Q730 395 752 455 Q785 450 800 500 L800 600 Z" fill="#0F766E"/>
+  <path d="M625 570 C618 522 632 492 645 466 C658 492 664 520 676 530 C686 488 708 468 718 448 C724 495 712 536 704 575 Z" fill="#FB7185" opacity="0.88"/>
+  <ellipse cx="420" cy="540" rx="140" ry="52" fill="#0B3B5E"/>
+  <path d="M350 532 Q370 480 396 510 Q422 465 448 512 Q470 485 492 532 Z" fill="#FBBF24" opacity="0.82"/>
+  <!-- Schools of Tropical Fish -->
+  <g fill="#FEF08A">
+    <path d="M290 250 Q316 234 342 250 Q316 266 290 250 Z M340 250 L356 238 L356 262 Z"/>
+    <path d="M350 296 Q372 282 394 296 Q372 310 350 296 Z M392 296 L406 286 L406 306 Z"/>
+    <path d="M250 322 Q268 311 286 322 Q268 333 250 322 Z M284 322 L296 314 L296 330 Z"/>
+  </g>
+  <g fill="#FDE68A" opacity="0.82">
+    <path d="M510 218 Q530 206 550 218 Q530 230 510 218 Z M548 218 L560 209 L560 227 Z"/>
+    <path d="M565 256 Q583 246 601 256 Q583 266 565 256 Z M599 256 L610 248 L610 264 Z"/>
+  </g>
+  <!-- Air Bubbles -->
+  <g fill="#ECFEFF" opacity="0.55">
+    <circle cx="215" cy="180" r="8"/><circle cx="232" cy="148" r="5"/><circle cx="204" cy="126" r="10"/>
+    <circle cx="486" cy="160" r="7"/><circle cx="505" cy="122" r="4"/><circle cx="472" cy="96" r="6"/>
+    <circle cx="628" cy="320" r="9"/><circle cx="645" cy="285" r="5"/>
+  </g>
+</svg>

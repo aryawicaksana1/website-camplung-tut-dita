@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Fun and Sport Fishing in Lovina North Bali">
+  <defs>
+    <linearGradient id="fishSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="fishSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#082F49"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="330" fill="url(#fishSky)"/>
+  <circle cx="620" cy="180" r="46" fill="#FEF9C3" opacity="0.92"/>
+  <!-- North Bali Misty Hills -->
+  <path d="M0 320 Q120 236 270 282 Q430 218 590 296 Q700 264 800 288 L800 335 L0 335 Z" fill="#0F4C5C" opacity="0.72"/>
+  <!-- Ocean -->
+  <rect y="325" width="800" height="275" fill="url(#fishSea)"/>
+  <g fill="none" stroke="#7DD3FC" stroke-linecap="round" opacity="0.32">
+    <path d="M30 375 Q160 365 290 375 T550 375" stroke-width="2.5"/>
+    <path d="M120 445 Q280 434 440 445 T760 445" stroke-width="3"/>
+    <path d="M60 520 Q240 508 420 520 T780 520" stroke-width="3.5"/>
+  </g>
+  <!-- Fishing Boat -->
+  <g transform="translate(150, 398)">
+    <path d="M0 44 Q120 68 290 58 Q372 52 418 22 L396 16 C322 44 128 46 22 28 Z" fill="#F8FAFC"/>
+    <path d="M12 36 C126 56 320 56 404 24" fill="none" stroke="#0B3B5E" stroke-width="8"/>
+    <path d="M-24 68 Q210 86 438 64" fill="none" stroke="#082F49" stroke-width="7"/>
+    <!-- Angler Silhouette & Bent Fishing Rod -->
+    <circle cx="318" cy="-4" r="11" fill="#082F49"/>
+    <path d="M302 36 Q318 6 336 34" fill="#082F49"/>
+    <path d="M332 18 Q435 -78 548 -46" fill="none" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+    <!-- Fishing Line curving into sea -->
+    <path d="M548 -46 Q558 30 564 112" fill="none" stroke="#E0F2FE" stroke-width="1.8" opacity="0.85"/>
+    <circle cx="564" cy="112" r="12" fill="none" stroke="#BAE6FD" stroke-width="2" opacity="0.7"/>
+  </g>
+</svg>
